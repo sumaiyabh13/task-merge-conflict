@@ -1,3 +1,9 @@
 hello, -->master
 
+<<<<<<< HEAD
 Hello --master(modified again)
+=========
+Hello-->feature-1
+>>>>>>> feature-1
+
+Edited and saved after merge conflict error
